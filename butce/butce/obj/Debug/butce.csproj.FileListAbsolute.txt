@@ -1,0 +1,11 @@
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\bin\Debug\butce.exe.config
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\bin\Debug\butce.exe
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\bin\Debug\butce.pdb
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.csproj.AssemblyReference.cache
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.Form1.resources
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.Properties.Resources.resources
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.csproj.GenerateResource.cache
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.csproj.CoreCompileInputs.cache
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.exe
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.pdb
+C:\Users\musta\OneDrive\Masaüstü\butce\butce\obj\Debug\butce.exe.config
